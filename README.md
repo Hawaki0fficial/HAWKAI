@@ -6,3 +6,6 @@
 4. Testnet Development
 5. Security Review
 6. Launch Evaluation
+Token Name: HAWKAI
+Token Symbol: HAWKAI
+Total Supply: 1,000,000,000
